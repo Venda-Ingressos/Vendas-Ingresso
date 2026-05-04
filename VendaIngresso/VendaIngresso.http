@@ -1,0 +1,6 @@
+@VendaIngresso_HostAddress = http://localhost:5062
+
+GET {{VendaIngresso_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
